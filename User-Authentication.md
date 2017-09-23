@@ -1,6 +1,6 @@
 # User Sign In
-Currently, user sign in fails for all non-dummy credentials. A crash will occur if you attempt to sign in with bad credentials. Use the following dummy username and password.
+Currently, user sign in fails for all non-dummy credentials. Failing credentials will clear the username and password fields. Use the following dummy credentials to access the rest of the application.
 
-**Username:** `test`
+**Username:* `test`
 
 **Password:** `test`
